@@ -1,5 +1,5 @@
 import React from 'react';
-import './Auth.css';
+import './auth.css';
 import { useState } from 'react';
 import api from '../api/axios';
 import { toast, ToastContainer } from 'react-toastify';

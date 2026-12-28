@@ -1,6 +1,6 @@
 import React, { useContext, useState } from 'react';
 import { jwtDecode } from "jwt-decode";
-import './Auth.css';
+import './auth.css';
 import api from '../api/axios';
 import { toast, ToastContainer } from 'react-toastify';
 import { useNavigate } from 'react-router';

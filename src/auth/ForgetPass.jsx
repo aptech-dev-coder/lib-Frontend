@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router';
 import { toast, ToastContainer } from 'react-toastify';
 import api from '../api/axios';
-import './Auth.css';
+import './auth.css';
 
 const ForgetPass = () => {
   const [email, setEmail] = useState('');

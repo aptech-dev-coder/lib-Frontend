@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import './Category.css'
+import './category.css'
 import api from '../../api/axios';
 import { Link } from 'react-router';
 import { toast } from 'react-toastify';
