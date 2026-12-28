@@ -1,0 +1,239 @@
+.admin-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.sidebar-user-info {
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+/* Admin Layout Container */
+.admin-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+/* Fixed Left Sidebar */
+.admin-sidebar {
+  width: 260px;
+  background-color: #111827;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  border-right: 1px solid #1f2937;
+}
+
+/* Sidebar Brand Header */
+.sidebar-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #1f2937;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+.sidebar-brand h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.admin-badge {
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 0.18rem 0.5rem;
+  border-radius: 5px;
+}
+
+/* Navigation Area */
+.sidebar-nav {
+  flex: 1;
+  padding: 1.25rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.sidebar-section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+  padding: 0.75rem 0.75rem 0.35rem;
+}
+
+.sidebar-menu,
+.sidebar-submenu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+/* Standard Links & Collapsible Triggers */
+.sidebar-link,
+.sidebar-group-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.62rem 0.85rem;
+  border-radius: 7px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #d1d5db;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  font-family: inherit;
+}
+
+.sidebar-link:hover,
+.sidebar-group-trigger:hover {
+  background-color: #1f2937;
+  color: #ffffff;
+}
+
+/* Active Route Styling (via NavLink) */
+.sidebar-link.active,
+.sidebar-sublink.active {
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Submenu Indentation */
+.sidebar-submenu {
+  padding-left: 0.85rem;
+  margin-top: 0.2rem;
+  border-left: 1px solid #374151;
+  margin-left: 0.85rem;
+}
+
+.sidebar-sublink {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  color: #9ca3af;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-sublink:hover {
+  background-color: #1f2937;
+  color: #ffffff;
+}
+
+/* Arrow Rotation */
+.arrow {
+  font-size: 0.8rem;
+  transition: transform 0.2s ease;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+/* Notification Count Pill */
+.sidebar-count {
+  background-color: #374151;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+}
+
+.sidebar-link.active .sidebar-count {
+  background-color: #312e81;
+}
+
+/* Sidebar Footer */
+.sidebar-footer {
+  padding: 1rem;
+  border-top: 1px solid #1f2937;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar-back-btn {
+  display: block;
+  text-align: center;
+  padding: 0.55rem;
+  border-radius: 6px;
+  background-color: #1f2937;
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-back-btn:hover {
+  background-color: #374151;
+  color: #ffffff;
+}
+
+.sidebar-logout-btn {
+  width: 100%;
+  padding: 0.55rem;
+  border-radius: 6px;
+  background-color: transparent;
+  border: 1px solid #374151;
+  color: #f87171;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.sidebar-logout-btn:hover {
+  background-color: rgba(239, 68, 68, 0.12);
+}
+
+/* Main Content Area */
+.admin-main-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-x: hidden;
+}
+
+/* Mobile Responsive Collapse */
+@media (max-width: 768px) {
+  .admin-wrapper {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+}

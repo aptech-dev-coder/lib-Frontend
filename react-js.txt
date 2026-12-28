@@ -1,0 +1,11 @@
+new react project command -> npm create vite@latest app_name
+framework => react.
+variant => js
+linter => es
+npm => yes
+
+vite.config changes. picutre say kaam dekhna
+npm i axios react-router
+api folder picture wala kaam
+author -> author-list.jsx picture wala kaam
+
