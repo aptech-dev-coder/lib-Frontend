@@ -10,9 +10,9 @@ export default defineConfig({
     },
     proxy:{
       '/api':{
-        target:'http://localhost:3000',
-        // secure:false,
-        // changeOrigin:true
+        target:'https://lib-backend-theta.vercel.app',
+        secure:true,
+        changeOrigin:true
       }
     }
   }
