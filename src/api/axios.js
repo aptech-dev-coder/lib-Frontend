@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://vercel.app",
+  baseURL: "https://lib-backend-theta.vercel.app/api/v1",
   withCredentials: true,
   headers: {
     "Content-Type": "application/json",
